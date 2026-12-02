@@ -1,7 +1,1 @@
-enum FetchState {
-  loading,
-  error,
-  network,
-  done,
-  noData,
-}
+enum FetchState { loading, error, network, done, noData }
